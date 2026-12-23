@@ -10,6 +10,8 @@ A documented repository of my practical Cisco Packet Tracer labs completed while
 | **Day 2** | Interfaces & Cables | Ethernet copper (UTP, straight-through/crossover), fiber (SMF/MMF), cabling topologies | [Day 02 Lab](./day-02-interfaces-cables/Day%2002%20Lab%20-%20Connecting%20Devices.pkt) | Completed |
 | **Day 3** | OSI Model & TCP/IP Suite | 7-layer OSI model, TCP/IP suite, encapsulation & decapsulation | [Day 03 Lab](./day-03-osi-tcp-ip/Day%2003%20Lab%20-%20OSI%20Model.pkt) | Completed |
 | **Day 4** | Intro to the CLI & Basic Device Security | User/Privileged/Global Config modes, `enable secret`, `service password-encryption`, `copy run start` | [Day 04 Lab](./day-04-cli-security/Day%2004%20Lab%20-%20Basic%20Device%20Security.pkt) | Completed |
+| **Days 5–6** | Ethernet LAN Switching | Switch forwarding, MAC address table, ARP, flooding/unknown unicast, `show mac address-table` | [Day 06 Lab](./day-05-06-ethernet-lan-switching/Day%2006%20Lab%20-%20Ethernet%20LAN%20Switching.pkt) | Completed |
+| **Days 7–8** | IPv4 Addressing (Parts 1 & 2) | IPv4 header, subnetting, network/broadcast/usable host ranges, CIDR | [Day 08 Lab](./day-07-08-ipv4-addressing-1-2/Day%2008%20Lab%20-%20IPv4%20Addresses.pkt) | Completed |
 
 ## Tools & Study Track
 * **Simulator:** Cisco Packet Tracer
