@@ -16,7 +16,7 @@ A documented repository of my practical Cisco Packet Tracer labs completed while
 | **Day 10** | IPv4 Header | Version, IHL, DSCP/ECN, Total Length, TTL, Protocol, Checksum, Source/Destination IP | No lab (theory studied) | Completed |
 | **Day 11** | Static Routing (Troubleshooting) | Static routes, `ip route`, `show ip route`, `ping`, `traceroute`, verifying next-hop & exit interface | [Day 11 Lab](./day-11-troubleshooting-static-routes/Day%2011%20Lab%20-%20Troubleshooting%20Static%20Routes.pkt) | Completed |
 | **Day 12** | Life of a Packet (Theory) | Layer 2/Layer 3 encapsulation, ARP, MAC rewrite per hop, IP stays end-to-end | [Day 12 Notes](./day-12-life-of-a-packet/README.md) | Completed |
-
+| **Day 13** | IPv4 Subnet Mastery Notes | Cheat sheet (`/25`–`/32`), multi-octet shorthand, 7-attribute workflow, odometer rule, hosts ↔ CIDR, VLSM, splitting networks, common pitfalls | [Day 13 Notes](./day-13-subnetting/README.md) | Completed |
 ## Tools & Study Track
 * **Simulator:** Cisco Packet Tracer
 * **Course & Materials:** Jeremy's IT Lab (CCNA 200-301), *Cisco: A Beginner's Guide*, and daily Anki spaced repetition
